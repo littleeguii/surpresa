@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nossa História ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+    <div class="intro-overlay">
+        <h1>Nossa História ❤️</h1>
+        <button id="entrar">Entrar 💖</button>
+    </div>
+</div>
+
+<!-- MÚSICA -->
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- LINHA DO TEMPO -->
+<section id="timeline" class="tela escondido">
+
+    <h1>Nossa Linha do Tempo ❤️</h1>
+
+    <div class="card" onclick="abrirMomento('m1')">
+        <img src="imagens/foto1.jpg">
+        <h2>"O beijo da minha vida"</h2>
+        <p>O dia em que tudo começou ✨</p>
+    </div>
+
+    <div class="card" onclick="abrirMomento('m2')">
+        <img src="imagens/foto2.jpg">
+        <h2>"Faz um pedido?"</h2>
+        <p>Um céu estrelado e muito amor querendo aparecer</p>
+    </div>
+
+    <div class="card" onclick="abrirMomento('m3')">
+        <img src="imagens/foto3.jpg">
+        <h2>"Eu amo cada detalhe seu porque eu amo você"</h2>
+        <p>Um momento que marcou para sempre 💖</p>
+    </div>
+
+    <div class="card" onclick="abrirMomento('m4')">
+        <img src="imagens/foto4.jpg">
+        <h2>Mais Um Capítulo Nosso</h2>
+        <p>Cada dia ao seu lado é único ✨</p>
+    </div>
+
+</section>
+
+<!-- MOMENTO 1 -->
+<section id="m1" class="tela escondido">
+    <h1>O Primeiro Beijo ❤️</h1>
+    <img src="imagens/foto1.jpg" class="foto-momento">
+    <p class="texto-momento">
+        Terça-Feira, 27 de agosto de 2024. Foi um dia normal, estavamos tendo nossas conversas cotidianas, dizendo sobre como havia sido o dia, diálogos interessantes entre flertes que iam e viam.
+        Quando depois de uma pequena piada sobre nos vermos após o encontro no final de semana anterior houve a frase "você precisa me dar o beijo da minha vida" e é ÓBVIO que aquilo era tudo que eu mais queria, eu queria te beijar como se a minha vida dependesse disso.
+        O meu coração acelerou, eu fiquei nervoso, as borboletas já estavam voando loucamente dentro de mim, e eu só conseguia pensar em como seria aquele beijo, como seria te beijar, como seria sentir o seu gosto, o seu cheiro, o seu toque, o seu calor, o seu amor.
+        E então, naquela noite silenciosa, dentro do carro quando menos esperávamos, durante risos e olhares eu te puxei, e te beijei como se fosse o momento mais importante da minha vida, como se fosse o beijo mais perfeito do mundo. E de fato era. Eu não esperava que eu estivesse dando o beijo da minha vida ali, o beijo que ia mudar o rumo de todo o meu futuro e toda a minha vida.
+        Foi o beijo de mil certezas, que me fez me sentir vivo como nunca antes, que me fez sentir que eu estava exatamente onde eu deveria estar, que me fez sentir que eu tinha encontrado a minha pessoa, a minha alma gêmea, o meu amor verdadeiro. Foi o beijo que me fez perceber que eu era capaz de amar e ser amado de uma forma tão intensa e tão profunda, que eu nunca tinha imaginado ser possível.
+        Foi o beijo de calor mais doce que eu já provei em toda a minha vida. Foi O BEIJO DA MINHA VIDA.
+    </p>
+    <button onclick="voltar()">Voltar</button>
+</section>
+
+<!-- MOMENTO 2 -->
+<section id="m2" class="tela escondido">
+    <h1>"Faz um pedido"</h1>
+    <img src="imagens/foto2.jpg" class="foto-momento">
+    <p class="texto-momento">
+        No meio de tantas incertezas, dúvidas, medos e inseguranças. Depois de dias caóticos e um reencontro para tomar um sorvete extremamente constrangedor e confuso, depois de uma briga sem sentido de dois corações lotados de paixões receosas, decidimos dar uma volta, afinal eu conhecia um lugar lindo a noite para ver as estrelas.
+        E lá, debaixo do céu estrelado, você me olha, olha para as estrelas e me explica as constelações. Naquele momento só existia uma coisa que se passava na minha cabeça e era "meu deus, eu quero beijar ela mais do que tudo nesse mundo" e eu não podia, quando você me disse para fazer um desejo eu só pensei em "espero que o destino saiba o que está fazendo e que as coisas aconteçam como devem acontecer"
+        Eu senti que você era a pessoa para mim, eu queria estar com você e eu sabia o QUANTO eu já estava perdidamente apaixonado por você. Então tivemos conversas difíceis, tivemos que conversar sobre sentimentos de verdade. E depois, dois dias depois em uma terça-feira qualquer, você me chamou para darmos uma volta na rua do porto, me entregou uma carta se declarando para mim, e foi a melhor coisa que eu li em séculos (20 anos)... Eu li a carta, escrevi no seu diário (desculpe por isso, mas não me arrependo kkk) e te beijei com todo o meu amor. Ali eu já sabia que eu era seu... Faz um pedido?
+    
+    </p>
+    <button onclick="voltar()">Voltar</button>
+</section>
+
+<!-- MOMENTO 3 -->
+<section id="m3" class="tela escondido">
+    <h1>Ops, escapou</h1>
+    <img src="imagens/foto3.jpg" class="foto-momento">
+    <p class="texto-momento">
+       Estavamos deitados na cama, você estava linda e maravilhosa como sempre, entretanto você não achava isso e fez um breve desabafo sobre como não se sentia bonita, e eu, no ápice da minha paixão não podia escutar aquilo sem fazer nada
+       AFINAL COMO PODE A MULHER MAIS PERFEITA DO MUNDO INTEIRO NÃO ESTAR SE ACHANDO BONITA AGORA? 
+       Em um gesto simples, mas simbólico, onde eu te beijei por inteira e falei sobre cada parte que eu amava no seu corpo (em um breve resumo, ele inteiro) eu acabei me declarando mais do que eu deveria naquele instante, e então foi onde soltei o primeiro "eu te amo"
+       O que era para ser uma forma simples de te fazer sentir bonita e mostrar o que eu achava lindo em você, acabou se tornando um marco na nossa história, "eu amo seu nariz, eu amo a sua boca, a sua testa, a sua barriga, os seus braços, a sua perna, a sua coxa, eu amo cada detalhe seu porque eu amo você". E eu me lembro da sua carinha de choro e a minha própria cara de espanto com isso, UAU EU FALEI QUE TE AMO????
+       Em seguida de um dialogo extremamente engraçado "eu acabei de falar que eu amo você, né..." "é..." "KKKKK... bem, eu te amo, espero que esteja se sentindo linda agora". 
+       E eu nunca vou esquecer da sua cartinha, declarando seu amor por mim, EU CHOREI QUANDO VOCÊ LEU!!!! e nossa. Amor, eu amo cada detalhe seu, pois todos eles fazem parte de você, e eu amo você.
+    </p>
+    <button onclick="voltar()">Voltar</button>
+</section>
+
+<!-- MOMENTO 4 -->
+<section id="m4" class="tela escondido">
+    <h1>"Você quer namorar comigo?"</h1>
+    <img src="imagens/foto4.jpg" class="foto-momento">
+    <p class="texto-momento">
+        Cartas sempre foram um ponto do nosso relacionamento, e eu sempre amei escrever para você e ler o que você escreve para mim, o meu pedido de namoro oficial não poderia ser de outra forma, nem em outro momento, foi tudo tão perfeito como deveria ser. Eu te amo demais e te chamar de namorada foi a melhor coisa que eu já fiz na vida até agora (ainda falta te chamar de esposa, mas isso acontecerá em breve)
+
+        Eu te amo mais do que tudo, meu amor e desde o dia 21 de dezembro de 2024, eu tenho a sorte de te chamar de namorada, e eu espero que seja para sempre, porque eu não quero mais ninguém além de você. Eu te amo demais, minha namorada linda, maravilhosa, perfeita, incrível, e eu quero passar o resto da minha vida ao seu lado, te amando, te cuidando, te fazendo feliz, e construindo uma história linda juntos.
+        Não posso te tirar todo o medo sobre o futuro, mas eu posso te garantir que eu vou estar ao seu lado em cada passo do caminho, enfrentando tudo o que vier, te amando cada vez mais e te apoiando em todos os seus sonhos, eu estarei aqui para te ajudar em tudo que eu conseguir para que você consiga ser quem você é, para que você não precise desistir de sonhos e seja feliz ao meu lado, quero que seja a mulher mais feliz e realizada do mundo. Esse é o meu sonho.
+        Eu quero ser seu homem, o seu pilar, aquele que você pode contar e que em qualquer ocasião estará lá para te apoiar, cuidar, te proteger e garantir que você seja feliz, e esteja cada vez mais ao topo, subindo degrau por degrau. Conquiste o mundo, raiozinho de sol. Eu já conquistei o meu e já estou realizando todos os meus sonhos só de ter você comigo. Te amo para todo o sempre (e eu amo mais)
+    </p>
+    <button onclick="voltar()">Voltar</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

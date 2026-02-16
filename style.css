@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+}
+
+/* INTRO COM FOTO */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("imagens/foto5.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    transition: opacity 0.8s ease;
+}
+
+.intro-overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 20px;
+}
+
+#entrar {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4f81;
+    color: white;
+    cursor: pointer;
+}
+
+/* TELAS */
+.tela {
+    padding: 120px 20px;
+    min-height: 100vh;
+    transition: opacity 0.5s ease;
+}
+
+.escondido {
+    display: none;
+}
+
+/* CARDS DA TIMELINE */
+.card {
+    background: rgba(255,255,255,0.15);
+    margin: 30px auto;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* MOMENTO */
+.foto-momento {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    margin: 30px 0;
+}
+
+.texto-momento {
+    max-width: 600px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+button {
+    margin-top: 30px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: #ff4f81;
+    cursor: pointer;
+}
+/* ===== SOLZINHOS ===== */
+
+.sol {
+    position: fixed;
+    bottom: -20px;
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle,
+        rgba(255, 223, 0, 0.95),   /* centro amarelo forte */
+        rgba(255, 200, 0, 0.6),    /* amarelo médio */
+        rgba(255, 180, 0, 0.2),    /* amarelo suave */
+        transparent
+    );
+    border-radius: 50%;
+    pointer-events: none;
+    animation: subirSol linear forwards;
+    z-index: 9999;
+}
+
+@keyframes subirSol {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
